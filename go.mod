@@ -4,8 +4,8 @@ go 1.26.0
 
 require (
 	github.com/mattn/go-sqlite3 v1.14.53
-	go.sia.tech/core v0.21.8
-	go.sia.tech/coreutils v0.25.3
+	go.sia.tech/core v0.21.9
+	go.sia.tech/coreutils v0.25.4
 	go.sia.tech/jape v0.14.4
 	go.uber.org/zap v1.28.0
 	golang.org/x/crypto v0.59.0
@@ -32,7 +32,7 @@ require (
 	go.sia.tech/mux v1.5.4 // indirect
 	go.uber.org/multierr v1.11.0 // indirect
 	golang.org/x/arch v0.0.0-20210923205945-b76863e36670 // indirect
-	golang.org/x/net v0.62.0 // indirect
+	golang.org/x/net v0.63.0 // indirect
 	golang.org/x/sys v0.50.0 // indirect
-	golang.org/x/tools v0.52.0 // indirect
+	golang.org/x/tools v0.53.0 // indirect
 )
